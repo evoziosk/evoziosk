@@ -42,6 +42,12 @@ A student companion bringing assignments, attendance, grades, and lecture notes 
 
 [Try the web app](https://bahria-cms.pages.dev) · [Android releases](https://github.com/evoziosk/bahria-cms-releases/releases/latest)
 
+### <img src="assets/code.svg" width="22" height="22" alt="" /> [Bahria University CMS and LMS app](https://github.com/evoziosk/bahria-university-cms-lms-app)
+
+MIT-licensed code for an unofficial Bahria University student app you can run yourself: an Android app, a web app and the Cloudflare Worker behind it. Includes a demo that needs no account.
+
+`Flutter` `Next.js` `TypeScript` `Cloudflare`
+
 <p align="center"><img src="assets/divider.svg" width="640" height="20" alt="" /></p>
 
 ## <img src="assets/code.svg" width="24" height="24" alt="" /> What I work with
